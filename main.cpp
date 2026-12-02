@@ -1,6 +1,10 @@
-#include <iostream>
+#include <QApplication>
+#include "mainwindow.h"
 
-int main() {
-    std::cout << "hi" << std::endl;
-    return 0;
+int main(int argc, char* argv[]) {
+    QApplication app(argc, argv);
+    MainWindow w;
+    w.resize(1250, 780);
+    w.show();
+    return app.exec();
 }

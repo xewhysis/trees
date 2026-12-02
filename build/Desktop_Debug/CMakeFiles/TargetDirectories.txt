@@ -1,0 +1,8 @@
+/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/CMakeFiles/tree_core.dir
+/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/CMakeFiles/Tree.dir
+/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/CMakeFiles/edit_cache.dir
+/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/CMakeFiles/rebuild_cache.dir
+/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/CMakeFiles/tree_core_autogen_timestamp_deps.dir
+/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/CMakeFiles/tree_core_autogen.dir
+/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/CMakeFiles/Tree_autogen_timestamp_deps.dir
+/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/CMakeFiles/Tree_autogen.dir

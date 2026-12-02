@@ -1,0 +1,89 @@
+{
+	"cmake" : 
+	{
+		"generator" : 
+		{
+			"multiConfig" : false,
+			"name" : "Ninja"
+		},
+		"paths" : 
+		{
+			"cmake" : "/nix/store/alba1v6yhnp6j9r61vi1cvvqd613l5xk-cmake-4.5.0/bin/cmake",
+			"cpack" : "/nix/store/alba1v6yhnp6j9r61vi1cvvqd613l5xk-cmake-4.5.0/bin/cpack",
+			"ctest" : "/nix/store/alba1v6yhnp6j9r61vi1cvvqd613l5xk-cmake-4.5.0/bin/ctest",
+			"root" : "/nix/store/alba1v6yhnp6j9r61vi1cvvqd613l5xk-cmake-4.5.0/share/cmake-4.5"
+		},
+		"version" : 
+		{
+			"isDirty" : false,
+			"major" : 4,
+			"minor" : 5,
+			"patch" : 0,
+			"string" : "4.5.0",
+			"suffix" : ""
+		}
+	},
+	"objects" : 
+	[
+		{
+			"jsonFile" : "codemodel-v2-5b8c64560fe627503fe6.json",
+			"kind" : "codemodel",
+			"version" : 
+			{
+				"major" : 2,
+				"minor" : 12
+			}
+		},
+		{
+			"jsonFile" : "cache-v2-8526f7b4a86c0cf0f90c.json",
+			"kind" : "cache",
+			"version" : 
+			{
+				"major" : 2,
+				"minor" : 0
+			}
+		},
+		{
+			"jsonFile" : "cmakeFiles-v1-a0228336a88dac9ce957.json",
+			"kind" : "cmakeFiles",
+			"version" : 
+			{
+				"major" : 1,
+				"minor" : 1
+			}
+		}
+	],
+	"reply" : 
+	{
+		"cache-v2" : 
+		{
+			"jsonFile" : "cache-v2-8526f7b4a86c0cf0f90c.json",
+			"kind" : "cache",
+			"version" : 
+			{
+				"major" : 2,
+				"minor" : 0
+			}
+		},
+		"cmakeFiles-v1" : 
+		{
+			"jsonFile" : "cmakeFiles-v1-a0228336a88dac9ce957.json",
+			"kind" : "cmakeFiles",
+			"version" : 
+			{
+				"major" : 1,
+				"minor" : 1
+			}
+		},
+		"codemodel-v2" : 
+		{
+			"jsonFile" : "codemodel-v2-5b8c64560fe627503fe6.json",
+			"kind" : "codemodel",
+			"version" : 
+			{
+				"major" : 2,
+				"minor" : 12
+			}
+		}
+	}
+}

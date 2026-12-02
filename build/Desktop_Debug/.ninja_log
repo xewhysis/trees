@@ -1,0 +1,27 @@
+# ninja log v7
+2	323	1796205439436357165	tree_core_autogen/timestamp	2a519c9365304ca8
+2	323	1796205439436357165	tree_core_autogen/mocs_compilation.cpp	2a519c9365304ca8
+2	323	1796205439436357165	/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/tree_core_autogen/timestamp	2a519c9365304ca8
+2	323	1796205439436357165	/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/tree_core_autogen/mocs_compilation.cpp	2a519c9365304ca8
+325	2307	1796205439450006026	CMakeFiles/tree_core.dir/treestore.cpp.o	2f75256d62c902ae
+324	2796	1796205439448959614	CMakeFiles/tree_core.dir/avltree.cpp.o	d55c149650806b28
+324	3208	1796205439449286494	CMakeFiles/tree_core.dir/rbtree.cpp.o	268465e6e2c41b10
+325	3456	1796205439449460448	CMakeFiles/tree_core.dir/splaytree.cpp.o	f4f65696e21aa1f7
+325	3787	1796205439449647487	CMakeFiles/tree_core.dir/treap.cpp.o	d136b8c2ffcc0523
+324	3866	1796205439449128439	CMakeFiles/tree_core.dir/btree.cpp.o	196f74756a32e20a
+326	4051	1796205439450395223	CMakeFiles/tree_core.dir/stepplayer.cpp.o	c8737e161e99199d
+325	4065	1796205439450168790	CMakeFiles/tree_core.dir/treelayout.cpp.o	4f11198561f83dfc
+326	4186	1796205439451013586	CMakeFiles/tree_core.dir/edgeitem.cpp.o	1895ccd187608496
+326	4492	1796205439450810798	CMakeFiles/tree_core.dir/nodeitem.cpp.o	b07b548c331859cb
+325	4648	1796205439449826461	CMakeFiles/tree_core.dir/treecontroller.cpp.o	1fd6b73632cf9a27
+324	5063	1796205439447660680	CMakeFiles/tree_core.dir/tree_core_autogen/mocs_compilation.cpp.o	b672e7c58b0b2ad1
+326	5538	1796205439451255708	CMakeFiles/tree_core.dir/mainwindow.cpp.o	73141ae147f07d54
+326	6356	1796205439450610835	CMakeFiles/tree_core.dir/treescene.cpp.o	14d9784efbe24019
+6356	6416	1796205445479322688	libtree_core.a	96ebf0575c850377
+6416	6456	1796205445571322152	Tree_autogen/timestamp	cdd841e5df6cd0b9
+6416	6456	1796205445571322152	Tree_autogen/mocs_compilation.cpp	cdd841e5df6cd0b9
+6416	6456	1796205445571322152	/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/Tree_autogen/timestamp	cdd841e5df6cd0b9
+6416	6456	1796205445571322152	/home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/Tree_autogen/mocs_compilation.cpp	cdd841e5df6cd0b9
+6457	6483	1796205445581322093	CMakeFiles/Tree.dir/Tree_autogen/mocs_compilation.cpp.o	e4b8d51a7a6a638d
+6457	8498	1796205445581563916	CMakeFiles/Tree.dir/main.cpp.o	3f61b5d7c3f71504
+8498	8897	1796205447622310108	Tree	2ca3b1a48c53f5e0

@@ -1,0 +1,5 @@
+set(__QT_DEPLOY_TARGETS "tree_core;Tree")
+set(__QT_DEPLOY_TARGET_tree_core_FILE /home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/libtree_core.a)
+set(__QT_DEPLOY_TARGET_tree_core_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_Tree_FILE /home/xewhysis/C++/gitprojects/tree/build/Desktop_Debug/Tree)
+set(__QT_DEPLOY_TARGET_Tree_TYPE EXECUTABLE)
